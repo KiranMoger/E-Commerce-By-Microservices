@@ -1,0 +1,7 @@
+package com.sr.app.kafka;
+
+
+@Servi
+public class NotificationService {
+
+}

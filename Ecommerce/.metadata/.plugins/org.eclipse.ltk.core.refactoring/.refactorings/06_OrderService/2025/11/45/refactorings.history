@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.sr.app.dto&apos; to &apos;10_notification-service/src/main/java/com.sr.app&apos;&#x0D;&#x0A;- Original project: &apos;06_OrderService&apos;&#x0D;&#x0A;- Destination element: &apos;10_notification-service/src/main/java/com.sr.app&apos;&#x0D;&#x0A;- Original element: &apos;06_OrderService/src/main/java/com.sr.app.dto&apos;" description="Copy package" destination="=10_notification-service/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.sr.app" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.sr.app.dto" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1762322940521" version="1.0"/>
+</session>

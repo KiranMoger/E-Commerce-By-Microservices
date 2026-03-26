@@ -1,0 +1,63 @@
+server:
+  port: 9090
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: auth-service
+              uri: lb://auth-service
+              predicates:
+                - Path=/api/auth/**
+
+            - id: user-service
+              uri: lb://user-service
+              predicates:
+                - Path=/api/user/**
+
+            - id: category-service
+              uri: lb://product-service
+              predicates:
+                - Path=/api/category/**
+
+            - id: product-service
+              uri: lb://product-service
+              predicates:
+                - Path=/api/product/**
+
+            - id: banner-service
+              uri: lb://product-service
+              predicates:
+                - Path=/api/banner/**
+
+            - id: cart-service
+              uri: lb://cart-service
+              predicates:
+                - Path=/api/cart/**
+
+            - id: payment-service
+              uri: lb://payment-service
+              predicates:
+                - Path=/api/payment/**
+
+            - id: order-service
+              uri: lb://order-service
+              predicates:
+                - Path=/api/order/**
+
+            - id: coupon-service
+              uri: lb://coupon-service
+              predicates:
+                - Path=/api/coupon/**
+
+            - id: review-service
+              uri: lb://review-service
+              predicates:
+                - Path=/api/review/**

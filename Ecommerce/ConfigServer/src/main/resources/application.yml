@@ -1,0 +1,20 @@
+server:
+  port: 8888  # The port on which the Config Server will run
+
+spring:
+  application:
+    name: config-server  # Name of this application, used for logging and registration
+  profiles:
+    active: native  # Activate the 'native' profile to load configurations from the local file system instead of Git
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: classpath:/config  # Location from where config files will be served, relative to 'resources' folder
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/  # URL of the Eureka server for service registration and discovery
+    register-with-eureka: true  # Enables this service to register itself with Eureka
+    fetch-registry: true  # Allows this service to fetch the registry from Eureka to discover other services

@@ -1,0 +1,10 @@
+server:
+  port: 8089
+
+  eureka:
+    client:
+      service-url:
+        defaultZone: http://localhost:8761/eureka/  # Eureka server's URL for registration and discovery
+      register-with-eureka: true  # Enables this service to register itself with Eureka
+      fetch-registry: true  # Enables this service to fetch registry information from Eureka
+
